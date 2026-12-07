@@ -1,0 +1,1 @@
+# CS50P Lecture 0, stopped at 0:00:00
