@@ -1,1 +1,1 @@
-# CS50P Lecture 0, stopped at 0:00:00
+# When I sit down, I start Lecture 0 at 0:00.
