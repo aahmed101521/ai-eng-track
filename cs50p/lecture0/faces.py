@@ -1,5 +1,10 @@
-x = input("Provide tex: ")
+def main():
+    x = input("Provide tex: ")
+    y = convert(x)
+    print(y)
 
-x = x.replace(":)", "🙂").replace(":(", "🙁")
 
-print(x)
+def convert(text):
+    return text.replace(":)", "🙂").replace(":(", "🙁")
+
+
