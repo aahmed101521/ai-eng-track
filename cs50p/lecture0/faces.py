@@ -7,4 +7,4 @@ def main():
 def convert(text):
     return text.replace(":)", "🙂").replace(":(", "🙁")
 
-
+main()
