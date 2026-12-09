@@ -1,4 +1,3 @@
-# When I sit down, I start Lecture 0 at 0:00.
 # Week 0
 1:25 he talks about the terminal window
 2:07 print(" ") 
@@ -26,7 +25,7 @@ print(*objects, sep=' ', end='\n', file=sys.stdout, flush=False)
 42:12 One way to include double quotes in a print statement ist o have single quotes on the outside and have double quotes on the inside
 42:43 "\" can be used as well, known as an escape character
 44:49 print(f"{variable}") is called an f-string which is a special way to print variables
-47:29 x.strip() removes white space from str. it is called a method
+47:29 x.strip() removes white space <from str. it is called a method
 50:04 x.capitalize() capitalizes the str
 51:48 x.title() would capitalize the first letters like a name
 58:52 x.split(9 can split a string into as many separate variables)
@@ -40,3 +39,4 @@ print(*objects, sep=' ', end='\n', file=sys.stdout, flush=False)
 1:25:27 print(f"{z:.2f}") would print 2 decimal values
 1:26:00 def() is used to create our own functions
 1:40:00 scope is what only exists in where you define it
+1:41:00 return 
