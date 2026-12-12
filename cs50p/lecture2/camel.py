@@ -6,5 +6,5 @@ for text in texts:
         text = text.lower()
         print("_" + text, sep ="", end = "")
     else:
-        print(text, sep ="", end = "")
+        print(text, sep = "", end = "")
 print()
