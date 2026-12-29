@@ -1,0 +1,28 @@
+event_id,period,minute,second,team,player,x,y,end_x,end_y,xg,outcome,is_goal,body_part,technique,shot_type,first_time
+1418a772-2a08-4917-b9ba-30ba2a496354,1,9,43,Ingolstadt,Lukas Hinterseer,94.0,50.8,94.8,50.4,0.024754608,Blocked,False,Right Foot,Normal,Open Play,False
+5d1f618c-912b-41c5-991b-cf10d4557cc4,1,10,29,Ingolstadt,Markus Suttner,95.4,18.8,100.3,22.4,0.007725545,Blocked,False,Left Foot,Normal,Open Play,True
+6079253e-1020-4121-999c-1ee7844abf0a,1,12,28,Werder Bremen,Fin Bartels,108.1,42.7,110.7,42.6,0.5246359,Saved,False,Right Foot,Normal,Open Play,True
+634e1fd2-6730-43af-ae46-1926ea4f6d33,1,16,9,Ingolstadt,Markus Suttner,97.6,38.9,120.0,45.3,0.03402051,Off T,False,Left Foot,Volley,Open Play,True
+4bdaa5f9-2cc0-4a07-8475-a930400f329f,1,16,50,Ingolstadt,Stefan Lex,107.9,46.4,109.5,45.4,0.30519632,Saved,False,Right Foot,Normal,Open Play,True
+9508a54b-4e60-44b3-8da1-d497e859698b,1,19,24,Werder Bremen,Philipp Bargfrede,89.7,51.0,120.0,28.9,0.020376781,Off T,False,Right Foot,Normal,Open Play,True
+3c49f5a9-bbda-46f1-b2fd-c5a0cecd6055,1,23,44,Werder Bremen,Fin Bartels,114.0,52.1,115.0,50.2,0.061488993,Blocked,False,Right Foot,Normal,Open Play,False
+a87541b2-e7e5-43fd-9a4d-077dec6db994,1,39,35,Werder Bremen,Jannik Vestergaard,105.2,42.8,105.9,42.6,0.016389528,Blocked,False,Head,Normal,Open Play,False
+d21273fc-d975-4a8c-b2ce-94a427a2a153,1,40,4,Werder Bremen,Aron Jóhannsson,97.9,34.5,120.0,47.6,0.06554618,Off T,False,Left Foot,Normal,Open Play,False
+b51066b4-1fa9-434c-adab-f9f31319dd8d,1,41,51,Ingolstadt,Stefan Lex,97.5,45.7,120.0,40.8,0.039025094,Off T,False,Right Foot,Half Volley,Open Play,True
+f779841f-1498-4049-a7e7-98739d1e5dfc,1,43,9,Werder Bremen,Santiago García,115.8,34.2,120.0,35.6,0.103556134,Off T,False,Head,Normal,Open Play,False
+0ca4d6cd-25fd-411c-a121-eeae0805e8c7,1,44,50,Werder Bremen,Fin Bartels,106.4,48.3,120.0,45.2,0.0677345,Off T,False,Right Foot,Normal,Open Play,True
+9b838cfa-2c6e-4312-803e-76f4e1f0e044,1,47,29,Ingolstadt,Mathew Leckie,92.2,54.4,120.0,48.6,0.015140914,Off T,False,Right Foot,Half Volley,Open Play,False
+67a8f6ad-e0fe-426d-94b4-f7dd81e3c6ef,2,49,49,Ingolstadt,Marvin Matip,107.3,36.3,120.0,37.8,0.032137536,Off T,False,Head,Normal,Open Play,False
+180600df-6ad1-4b33-ae15-290783f84c53,2,50,59,Werder Bremen,Theodor Gebre Selassie,109.6,49.3,118.5,43.4,0.10014619,Saved,False,Right Foot,Half Volley,Open Play,False
+9af09e96-79db-43a7-8156-7b024ba09e06,2,52,14,Werder Bremen,Claudio Miguel Pizarro Bossio,111.3,40.2,120.0,46.3,0.08977438,Off T,False,Head,Normal,Open Play,False
+fec823b8-b119-4a5a-b330-a5eaed22c218,2,66,48,Ingolstadt,Pascal Groß,84.5,33.1,117.9,41.9,0.0066873976,Saved,False,Right Foot,Normal,Free Kick,False
+a82f2e6d-af8d-4994-8e16-30b4f426e055,2,71,52,Ingolstadt,Alfredo Morales,97.1,46.3,120.0,34.5,0.024708431,Off T,False,Right Foot,Half Volley,Open Play,False
+60ce7557-3c9e-4fe6-904e-40d78beda112,2,73,12,Werder Bremen,Anthony Ujah,116.4,47.2,117.5,45.2,0.07999768,Saved,False,Head,Normal,Open Play,False
+7eb926c6-d81e-46d3-bf1e-33c0af9fd711,2,73,42,Ingolstadt,Alfredo Morales,111.4,39.8,112.9,31.5,0.08264017,Wayward,False,Head,Normal,Open Play,False
+a6e54348-270d-4f23-a705-b0836322f6f4,2,73,45,Ingolstadt,Mathew Leckie,112.9,22.8,114.0,25.4,0.011074286,Blocked,False,Right Foot,Normal,Open Play,False
+a530c58c-d4be-40f3-b884-ff054d205328,2,79,17,Ingolstadt,Mathew Leckie,97.9,54.9,115.8,41.4,0.029367527,Saved,False,Right Foot,Normal,Open Play,False
+7a91caed-6dab-499e-9661-e03873478ea1,2,83,32,Werder Bremen,Philipp Bargfrede,92.5,26.6,93.9,27.1,0.021025345,Blocked,False,Left Foot,Normal,Open Play,False
+0ac0006d-38cf-423c-9af4-29805a847ea5,2,86,24,Werder Bremen,Levin Mete Öztunali,92.7,30.7,120.0,41.0,0.02911606,Off T,False,Right Foot,Normal,Open Play,False
+f0436e8d-85f3-4746-9ee3-fe55eddf416d,2,88,33,Werder Bremen,Anthony Ujah,98.2,27.9,120.0,34.5,0.03895807,Off T,False,Right Foot,Normal,Open Play,False
+7dd34a47-aa86-43d3-9eaa-481c5b78fb29,2,90,9,Werder Bremen,Claudio Miguel Pizarro Bossio,114.7,41.2,120.0,37.2,0.22518249,Off T,False,Head,Normal,Open Play,False
+bd9c90f8-a94f-470c-a100-d2bf08cc2ee9,2,92,17,Ingolstadt,Moritz Hartmann,108.2,40.1,120.0,36.4,0.7835,Goal,True,Right Foot,Normal,Penalty,False
