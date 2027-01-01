@@ -1,14 +1,18 @@
-class Playlist:
-    def __init__(self, name):
-        self.name = name
-        self.songs = []
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
     
-    def add(self, song):
-        self.songs.append(song)
+    def distance_to(self, other_point):
+        dx2 = (self.x - other_point.x)**2
+        dy2 = (self.y - other_point.y)**2
         
+        return ((dx2 + dy2)**(1/2))
+    
     def __repr__(self):
-        return f"Playlist({self.name}, {len(self.songs)} song)"
+        return f"Point({self.x}, {self.y})"
 
-road = Playlist("Road trip")
-road.add("Song A")
-print(road) # Playlist(Road trip, 1 songs)
+p1 = Point(0, 0)
+p2 = Point(3, 4)
+
+print(p1.distance_to(p2))
