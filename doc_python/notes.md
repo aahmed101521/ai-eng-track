@@ -90,3 +90,18 @@ When looping through dictionaries, the key and corresponding value can be retrie
 # 9 Classes
 Classes provide a means of bundling data and functionality together. Creating a new class creates a new type of object, allowing new instances of that type to be made. Each class instance can have attributes attached to it for maintaining its state. Class instances can also have methods (defined by their class) for modifying its state.
 
+# What is the difference between a class and an object?
+
+A class is a blueprint, while an object is an individual instance created using that blueprint. A class is a blueprint that defines the attributes and methods of a particular type of object. An object is an instance of a class that can hold its own data and use methods defined by the class. Multiple objects an be created by the class. 
+
+# What does __init__ run?
+
+__init__ is a special method that python automatically calls when a new instance of a class is created. Its purpose is to initialize the object's attributes and establish its initial state.  
+
+# What is self?
+
+self is a reference to the current instance of a class. It allows instance methods to access and modify the attributes of that particular object and call its other methods. Python automatically passes the instance as the first argument when an instance method is called through an object.
+
+# What is the difference between class variable and instance variable?
+
+A class variable is defined at the class level and is shared by all instances of that class ny default. An instance variable belongs to a particular object and is usually defined by using self inside __init__() method. Each instance can maintain its own values independently. 
