@@ -16,11 +16,11 @@ unpaid = []
 for order in orders:
     if order["paid"]:
         paid += 1
-        paid_total += float(order["price"])
+        paid_total += order["price"]
     else:
         unpaid.append(order)
 
-print("\n")
+print()
 print(f"Total price of all orders: {total_amount}")
 print(f"Number of paid orders: {paid}")
 print(f"Total paid price: {paid_total}")
