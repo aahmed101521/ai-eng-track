@@ -16,5 +16,10 @@ for word in words:
         
 print(word_totals)
 
-ranked = sorted(list(word_totals.items()), key = lambda pair:pair[1], reverse = True)
+ranked = sorted(word_totals.items(), key = lambda pair:pair[1], reverse = True)
 print(ranked)
+
+def read_words(word: str) -> list[str]:
+    path = Path("tiny.txt")
+    words = path.read_text(encoding="utf-8").lower().split()
+    return words

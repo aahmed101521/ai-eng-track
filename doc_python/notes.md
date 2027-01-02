@@ -105,3 +105,15 @@ self is a reference to the current instance of a class. It allows instance metho
 # What is the difference between class variable and instance variable?
 
 A class variable is defined at the class level and is shared by all instances of that class ny default. An instance variable belongs to a particular object and is usually defined by using self inside __init__() method. Each instance can maintain its own values independently. 
+
+# Which methods does a dataclass write for you?
+By default, @dataclass generates __init__, __repr__, and __eq__
+
+# Why was p2 == p3 False in point.py but True in point_dc.py?
+Because point.py inherits object.__eq__ (checking memory identity, so separate instances are False), whereas point_dc.py's @dataclass generates __eq__ to compare field values (True when x and y match).
+
+# What does -> float mean, and does Python check it when the code runs?
+-> float is a return type annotation telling readers, editors, and static type checkers (like mypy) that the function is expected to return a float—and no, Python does not enforce or check it at runtime, so returning an int or str won't crash on that annotation alone.
+
+# How do you count words with a dictionary? Write the idea in plain words, without code.
+You start with an empty dictionary—think of it as a tally sheet where each word is a label and its value is the running count—and then go through the text one word at a time. For each word (usually after normalizing case and punctuation so "Goal" and "goal" count together), you look it up on the sheet: if it isn't there yet, you add it with a count of one; if it is already there, you increase its count by one. When you finish scanning every word, the dictionary holds the total frequency of each word.
