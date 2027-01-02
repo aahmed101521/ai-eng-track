@@ -9,15 +9,18 @@ print(words)
 print(len(words)) # total words
 print(len(set(words))) # total unique words
 
-word_totals = {}
+def total_words(words:list[str]) -> dict[str, int]:
+    word_totals = {}
 
-for word in words:
-    if word in word_totals:
-        word_totals[word] += 1
-    else:
-        word_totals[word] = 1
+    for word in words:
+        if word in word_totals:
+            word_totals[word] += 1
+        else:
+            word_totals[word] = 1
         
-print(word_totals)
+    return word_totals
+
+word_totals = total_words(words)
 
 ranked = sorted(word_totals.items(), key = lambda pair:pair[1], reverse = True)
 print(ranked)
