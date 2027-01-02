@@ -19,7 +19,7 @@ print(word_totals)
 ranked = sorted(word_totals.items(), key = lambda pair:pair[1], reverse = True)
 print(ranked)
 
-def read_words(word: str) -> list[str]:
-    path = Path("tiny.txt")
+def read_words(filename: str) -> list[str]:
+    path = Path(filename)
     words = path.read_text(encoding="utf-8").lower().split()
     return words
