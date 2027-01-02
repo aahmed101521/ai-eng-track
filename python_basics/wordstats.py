@@ -15,3 +15,6 @@ for word in words:
         word_totals[word] = 1
         
 print(word_totals)
+
+ranked = sorted(list(word_totals.items()), key = lambda pair:pair[1], reverse = True)
+print(ranked)
