@@ -1,7 +1,10 @@
 from pathlib import Path
 
-path = Path("tiny.txt")
-words = path.read_text(encoding="utf-8").lower().split() 
+def read_words(filename: str) -> list[str]:
+    path = Path(filename)
+    words = path.read_text(encoding="utf-8").lower().split()
+    return words
+words = read_words("tiny.txt")
 print(words)
 print(len(words)) # total words
 print(len(set(words))) # total unique words
@@ -19,7 +22,3 @@ print(word_totals)
 ranked = sorted(word_totals.items(), key = lambda pair:pair[1], reverse = True)
 print(ranked)
 
-def read_words(filename: str) -> list[str]:
-    path = Path(filename)
-    words = path.read_text(encoding="utf-8").lower().split()
-    return words
