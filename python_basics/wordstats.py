@@ -3,6 +3,8 @@ from pathlib import Path
 path = Path("tiny.txt")
 words = path.read_text(encoding="utf-8").lower().split() 
 print(words)
+print(len(words)) # total words
+print(len(set(words))) # total unique words
 
 word_totals = {}
 
@@ -13,5 +15,3 @@ for word in words:
         word_totals[word] = 1
         
 print(word_totals)
-
-    
